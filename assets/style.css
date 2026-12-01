@@ -55,6 +55,16 @@ nav a.lang {
   border-radius: 4px;
   padding: 0.1rem 0.5rem;
 }
+nav a.hl {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 4px;
+  padding: 0.15rem 0.6rem;
+  font-weight: 600;
+  white-space: nowrap;
+  display: inline-block;
+}
+nav a.hl:hover { text-decoration: none; opacity: 0.9; }
 
 main {
   max-width: var(--max);
